@@ -1,0 +1,5 @@
+# For Apache hosts (e.g. gerbsed.com): let Canvas embed the program, and never cache the data file.
+Header always set Content-Security-Policy "frame-ancestors 'self' https://*.instructure.com https://gerbsed.com https://*.gerbsed.com"
+<FilesMatch "program\.js$">
+  Header set Cache-Control "no-cache"
+</FilesMatch>
