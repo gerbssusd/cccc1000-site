@@ -7,7 +7,7 @@ window.CCCC = {
   "meets": "Mondays and Wednesdays, 6:00–8:05 p.m.",
   "instructor": "Professor David Gerber",
   "email": "david.gerber@cerrocoso.edu",
-  "slides_base": "https://slides.gerbsed.com",
+  "slides_base": "https://c1000.gerbsed.com",
   "canvas": "https://kccd.instructure.com",
   "start": "18:00",
   "end": "20:05"
