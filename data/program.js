@@ -1635,81 +1635,861 @@ window.CCCC = {
    "date": "2027-04-05",
    "week": 11,
    "paper": 4,
-   "draft": true,
-   "title": "Paper 4 begins",
-   "image": null
+   "kicker": "Read & discuss",
+   "title": "Then and Now",
+   "image": {
+    "src": "img/dalloway-1925.jpg",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/Mrs_Dalloway_1925.jpg?width=1400",
+    "alt": "Dust jacket of the 1925 first edition of Mrs. Dalloway: loose painted flowers and the title in hand lettering.",
+    "credit": "Vanessa Bell, dust jacket for <em>Mrs. Dalloway</em>, Hogarth Press, 1925. Public domain in the US, via Wikimedia Commons.",
+    "contain": true
+   },
+   "quote": {
+    "text": "On or about December 1910 human character changed.",
+    "by": "Virginia Woolf",
+    "source": "“Mr. Bennett and Mrs. Brown,” 1924"
+   },
+   "raiser": "Name one thing from the 1920s that we're still arguing about.",
+   "objectives": [
+    "Write a debatable question that connects the modernist era to now.",
+    "Use a tertiary source for background and leads, not evidence."
+   ],
+   "slos": [
+    1,
+    2
+   ],
+   "program": [
+    {
+     "at": "6:00",
+     "kind": "raiser",
+     "title": "Curtain raiser",
+     "detail": "Still arguing about it"
+    },
+    {
+     "at": "6:10",
+     "kind": "discuss",
+     "title": "Lane overviews",
+     "detail": "What did the encyclopedia leave out?"
+    },
+    {
+     "at": "6:50",
+     "kind": "discuss",
+     "title": "Six corners",
+     "detail": "Stand at your lane's sign"
+    },
+    {
+     "at": "7:08",
+     "kind": "break",
+     "title": "Intermission"
+    },
+    {
+     "at": "7:15",
+     "kind": "talk",
+     "title": "Writing a researched position argument",
+     "deck": "wk11-position"
+    },
+    {
+     "at": "7:45",
+     "kind": "workshop",
+     "title": "Question lab",
+     "detail": "Three questions; keep one"
+    },
+    {
+     "at": "7:58",
+     "kind": "close",
+     "title": "Curtain call",
+     "detail": "Bring your question Wednesday"
+    }
+   ],
+   "vocab": [
+    {
+     "term": "Position argument",
+     "def": "A researched stand on a question people actually disagree about."
+    },
+    {
+     "term": "Tertiary source",
+     "def": "A summary of other people's research: encyclopedias, textbooks, Wikipedia."
+    }
+   ],
+   "due": [
+    {
+     "when": "Wed., Apr. 7",
+     "what": "Read the Wk11 Writing Text · Micro 7 in class"
+    },
+    {
+     "when": "Sun., Apr. 11",
+     "what": "Wk11 Discussion post"
+    }
+   ],
+   "lobby": [
+    "position",
+    "course",
+    "lit"
+   ]
   },
   {
    "date": "2027-04-07",
    "week": 11,
    "paper": 4,
-   "draft": true,
-   "image": null
+   "kicker": "Write",
+   "title": "Good Enough to Cite?",
+   "image": {
+    "src": "img/crisis-1920.jpg",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Crisis%2C_special_education_number%2C_cover%2C_July_1920.jpg?width=1400",
+    "alt": "Cover of The Crisis magazine, July 1920 education number, with a photograph of a young graduate.",
+    "credit": "<em>The Crisis</em>, cover, July 1920. Public domain, via Wikimedia Commons.",
+    "contain": true
+   },
+   "quote": {
+    "text": "The world that we have to deal with politically is out of reach, out of sight, out of mind.",
+    "by": "Walter Lippmann",
+    "source": "*Public Opinion*, 1922"
+   },
+   "raiser": "Where did you last get a fact you believed without checking?",
+   "objectives": [
+    "Use a tertiary source as a stepping stone to citable sources.",
+    "Evaluate a source with CRAAP or RADAR."
+   ],
+   "slos": [
+    1,
+    2
+   ],
+   "program": [
+    {
+     "at": "6:00",
+     "kind": "raiser",
+     "title": "Curtain raiser",
+     "detail": "A fact you never checked"
+    },
+    {
+     "at": "6:08",
+     "kind": "talk",
+     "title": "Tertiary sources",
+     "deck": "wk11-tertiary"
+    },
+    {
+     "at": "6:22",
+     "kind": "talk",
+     "title": "Evaluating sources: CRAAP and RADAR",
+     "deck": "wk11-evaluating"
+    },
+    {
+     "at": "6:50",
+     "kind": "workshop",
+     "title": "Score your source",
+     "detail": "Evidence, example, or neither?"
+    },
+    {
+     "at": "7:05",
+     "kind": "break",
+     "title": "Intermission"
+    },
+    {
+     "at": "7:12",
+     "kind": "write",
+     "title": "Wk11 Micro Essay in Clarity",
+     "detail": "Your Paper 4 question · 40 minutes"
+    },
+    {
+     "at": "7:55",
+     "kind": "close",
+     "title": "Curtain call",
+     "detail": "Quiz 4 Monday: Works Cited"
+    }
+   ],
+   "vocab": [
+    {
+     "term": "CRAAP",
+     "def": "Currency, Relevance, Authority, Accuracy, Purpose."
+    },
+    {
+     "term": "RADAR",
+     "def": "Relevance, Authority, Date, Appearance, Reason for writing."
+    }
+   ],
+   "due": [
+    {
+     "when": "Mon., Apr. 12",
+     "what": "Quiz 4 (Works Cited) · read Lippmann, ch. 1"
+    },
+    {
+     "when": "Sun., Apr. 18",
+     "what": "Paper 4 Annotated Bibliography"
+    }
+   ],
+   "lobby": [
+    "sources",
+    "position",
+    "course"
+   ]
   },
   {
    "date": "2027-04-12",
    "week": 12,
    "paper": 4,
-   "draft": true,
-   "title": "Quiz 4: Works Cited",
-   "image": null
+   "kicker": "Quiz & discuss",
+   "title": "Pictures in Our Heads",
+   "image": {
+    "src": "img/crisis-1924.png",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/CrisisMagazineJanuary1924.png?width=1400",
+    "alt": "Cover of The Crisis magazine, January 1924.",
+    "credit": "<em>The Crisis</em>, cover, January 1924. Public domain, via Wikimedia Commons.",
+    "contain": true
+   },
+   "quote": {
+    "text": "The world outside and the pictures in our heads.",
+    "by": "Walter Lippmann",
+    "source": "title of chapter 1, *Public Opinion*, 1922"
+   },
+   "raiser": "Your feed this morning: what picture of the world did it give you?",
+   "objectives": [
+    "Build MLA entries for books, chapters, articles, films, and recordings.",
+    "Write annotations that summarize, assess, and name a use."
+   ],
+   "slos": [
+    1,
+    2,
+    3
+   ],
+   "program": [
+    {
+     "at": "6:00",
+     "kind": "quiz",
+     "title": "Style & Mechanics Quiz 4",
+     "detail": "Works Cited · on paper · 12 minutes"
+    },
+    {
+     "at": "6:15",
+     "kind": "discuss",
+     "title": "Lippmann's island",
+     "detail": "Is the pseudo-environment bigger now?"
+    },
+    {
+     "at": "7:05",
+     "kind": "break",
+     "title": "Intermission"
+    },
+    {
+     "at": "7:12",
+     "kind": "talk",
+     "title": "Building an annotated bibliography",
+     "deck": "wk12-annotated"
+    },
+    {
+     "at": "7:42",
+     "kind": "write",
+     "title": "Write one annotation now",
+     "detail": "Summarize · assess · use"
+    },
+    {
+     "at": "7:58",
+     "kind": "close",
+     "title": "Curtain call",
+     "detail": "Bring your sources Wednesday"
+    }
+   ],
+   "vocab": [
+    {
+     "term": "Pseudo-environment",
+     "def": "Lippmann's term for the secondhand picture of the world we act on."
+    },
+    {
+     "term": "Annotation",
+     "def": "A short paragraph that summarizes, assesses, and names a use for a source."
+    }
+   ],
+   "due": [
+    {
+     "when": "Sun., Apr. 18",
+     "what": "Annotated Bibliography (Clarity) · Wk12 Discussion post"
+    }
+   ],
+   "lobby": [
+    "sources",
+    "position",
+    "advertising"
+   ]
   },
   {
    "date": "2027-04-14",
    "week": 12,
    "paper": 4,
-   "draft": true,
-   "image": null
+   "kicker": "Research",
+   "title": "In the Stacks",
+   "image": {
+    "src": "img/weary-blues-1926.jpg",
+    "remote": "",
+    "alt": "Cover of Langston Hughes's The Weary Blues (1926): a stylized pianist in black silhouette against red and yellow.",
+    "credit": "Miguel Covarrubias, cover of <em>The Weary Blues</em> by Langston Hughes, Knopf, 1926. Public domain in the US.",
+    "contain": true
+   },
+   "quote": {
+    "text": "Omit needless words.",
+    "by": "William Strunk Jr.",
+    "source": "*The Elements of Style*, 1918"
+   },
+   "raiser": "Which of your eight sources is the weakest? Why?",
+   "objectives": [
+    "Find scholarly sources in the library's databases.",
+    "Write annotations that summarize, assess, and name a use."
+   ],
+   "slos": [
+    1,
+    2
+   ],
+   "program": [
+    {
+     "at": "6:00",
+     "kind": "raiser",
+     "title": "Curtain raiser",
+     "detail": "Your weakest source"
+    },
+    {
+     "at": "6:08",
+     "kind": "workshop",
+     "title": "Database tour",
+     "detail": "Search terms from your lane's overview"
+    },
+    {
+     "at": "6:30",
+     "kind": "write",
+     "title": "Research and annotation workshop",
+     "detail": "Conferences at the front"
+    },
+    {
+     "at": "7:10",
+     "kind": "break",
+     "title": "Intermission"
+    },
+    {
+     "at": "7:17",
+     "kind": "write",
+     "title": "Research and annotation workshop"
+    },
+    {
+     "at": "7:55",
+     "kind": "close",
+     "title": "Curtain call",
+     "detail": "Annotated bibliography due Sunday"
+    }
+   ],
+   "due": [
+    {
+     "when": "Sun., Apr. 18",
+     "what": "Paper 4 Annotated Bibliography (Clarity)"
+    },
+    {
+     "when": "Mon., Apr. 19",
+     "what": "Read Bernays, *Propaganda*, ch. 1"
+    }
+   ],
+   "lobby": [
+    "sources",
+    "process",
+    "position"
+   ]
   },
   {
    "date": "2027-04-19",
    "week": 13,
    "paper": 4,
-   "draft": true,
-   "image": null
+   "kicker": "Read & discuss",
+   "title": "Spotting the Trap",
+   "image": {
+    "src": "img/stamp-out-kaiser.jpg",
+    "remote": "",
+    "alt": "World War I bond poster: a giant boot labeled with the U.S. flag stamps on a tiny figure of the Kaiser. Help Uncle Sam stamp out the Kaiser.",
+    "credit": "<em>Help Uncle Sam Stamp Out the Kaiser</em>, c. 1918. U.S. government poster. Public domain.",
+    "contain": true
+   },
+   "quote": {
+    "text": "The conscious and intelligent manipulation of the organized habits and opinions of the masses is an important element in democratic society.",
+    "by": "Edward Bernays",
+    "source": "*Propaganda*, 1928"
+   },
+   "raiser": "An ad you saw this week: what did it want you to feel?",
+   "objectives": [
+    "Tell a psychologically compelling argument from a rationally compelling one.",
+    "Identify and test eight common fallacies."
+   ],
+   "slos": [
+    1
+   ],
+   "program": [
+    {
+     "at": "6:00",
+     "kind": "raiser",
+     "title": "Curtain raiser",
+     "detail": "What did the ad want you to feel?"
+    },
+    {
+     "at": "6:10",
+     "kind": "discuss",
+     "title": "Bernays, “Organizing Chaos”",
+     "detail": "Claim, evidence, and who's in charge"
+    },
+    {
+     "at": "7:05",
+     "kind": "break",
+     "title": "Intermission"
+    },
+    {
+     "at": "7:12",
+     "kind": "talk",
+     "title": "Spotting the trap: logical fallacies",
+     "deck": "wk13-fallacies"
+    },
+    {
+     "at": "7:45",
+     "kind": "workshop",
+     "title": "Name the trap",
+     "detail": "1910s posters in small groups"
+    },
+    {
+     "at": "7:58",
+     "kind": "close",
+     "title": "Curtain call",
+     "detail": "Bring your position Wednesday"
+    }
+   ],
+   "vocab": [
+    {
+     "term": "Logical fallacy",
+     "def": "A common error in reasoning that undermines an argument."
+    },
+    {
+     "term": "Propaganda",
+     "def": "Organized persuasion of a mass audience; Bernays used the word with pride."
+    }
+   ],
+   "due": [
+    {
+     "when": "Wed., Apr. 21",
+     "what": "Read the Wk13 Writing Text · Micro 8 in class"
+    },
+    {
+     "when": "Sun., Apr. 25",
+     "what": "Wk13 Discussion post: Bernays Today"
+    }
+   ],
+   "lobby": [
+    "fallacy",
+    "advertising",
+    "posters"
+   ]
   },
   {
    "date": "2027-04-21",
    "week": 13,
    "paper": 4,
-   "draft": true,
-   "image": null
+   "kicker": "Write",
+   "title": "The Other Side",
+   "image": {
+    "src": "img/suffrage-parade.jpg",
+    "remote": "",
+    "alt": "A long suffrage parade marching down a wide city avenue lined with crowds.",
+    "credit": "Woman suffrage parade, c. 1913–1917. Library of Congress. Public domain.",
+    "contain": false
+   },
+   "quote": {
+    "text": "Use no superfluous word, no adjective which does not reveal something.",
+    "by": "Ezra Pound",
+    "source": "“A Few Don'ts by an Imagiste,” 1913"
+   },
+   "raiser": "Write the strongest objection to your Paper 4 position in one sentence.",
+   "objectives": [
+    "State an objection fairly: a steel man, not a straw man.",
+    "Respond by conceding, qualifying, or refuting."
+   ],
+   "slos": [
+    2,
+    3
+   ],
+   "program": [
+    {
+     "at": "6:00",
+     "kind": "raiser",
+     "title": "Curtain raiser",
+     "detail": "Your strongest objection"
+    },
+    {
+     "at": "6:08",
+     "kind": "talk",
+     "title": "Answering counterarguments",
+     "deck": "wk13-counter"
+    },
+    {
+     "at": "6:40",
+     "kind": "workshop",
+     "title": "Steel-man your partner"
+    },
+    {
+     "at": "7:00",
+     "kind": "break",
+     "title": "Intermission"
+    },
+    {
+     "at": "7:07",
+     "kind": "write",
+     "title": "Wk13 Micro Essay in Clarity",
+     "detail": "Answering the other side · 40 minutes"
+    },
+    {
+     "at": "7:55",
+     "kind": "close",
+     "title": "Curtain call",
+     "detail": "Quiz 5 Monday"
+    }
+   ],
+   "vocab": [
+    {
+     "term": "Steel man",
+     "def": "The other side, stated so well its believers would agree with your version."
+    }
+   ],
+   "due": [
+    {
+     "when": "Mon., Apr. 26",
+     "what": "Quiz 5 (semicolons, colons, concision) · read Strunk"
+    },
+    {
+     "when": "Sun., May 2",
+     "what": "Paper 4 Workshop draft (PDF)"
+    }
+   ],
+   "lobby": [
+    "fallacy",
+    "position",
+    "workshop"
+   ]
   },
   {
    "date": "2027-04-26",
    "week": 14,
    "paper": 4,
-   "draft": true,
-   "title": "Quiz 5: Semicolons, colons, concision",
-   "image": null
+   "kicker": "Quiz & discuss",
+   "title": "Who's Kicking Whom?",
+   "image": {
+    "src": "img/hemingway-typewriter.jpg",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/Ernest_Hemingway_typewriter.jpg?width=1400",
+    "alt": "Ernest Hemingway's Underwood portable typewriter beside its leather case.",
+    "credit": "Ernest Hemingway's Underwood portable typewriter. Via Wikimedia Commons.",
+    "contain": false
+   },
+   "quote": {
+    "text": "Vigorous writing is concise.",
+    "by": "William Strunk Jr.",
+    "source": "*The Elements of Style*, 1918"
+   },
+   "raiser": "Find the longest sentence in your Paper 4 draft. Count its words.",
+   "objectives": [
+    "Revise sentences with the Paramedic Method and measure the result.",
+    "Use semicolons and colons correctly."
+   ],
+   "slos": [
+    3
+   ],
+   "program": [
+    {
+     "at": "6:00",
+     "kind": "quiz",
+     "title": "Style & Mechanics Quiz 5",
+     "detail": "Semicolons, colons, concision · on paper · 12 minutes"
+    },
+    {
+     "at": "6:15",
+     "kind": "discuss",
+     "title": "Strunk's rules",
+     "detail": "Which have aged? Which haven't?"
+    },
+    {
+     "at": "7:05",
+     "kind": "break",
+     "title": "Intermission"
+    },
+    {
+     "at": "7:12",
+     "kind": "talk",
+     "title": "Revising with the Paramedic Method",
+     "deck": "wk14-paramedic"
+    },
+    {
+     "at": "7:40",
+     "kind": "workshop",
+     "title": "Paramedic one paragraph",
+     "detail": "Compute your lard factor"
+    },
+    {
+     "at": "7:58",
+     "kind": "close",
+     "title": "Curtain call",
+     "detail": "Bring that paragraph Wednesday"
+    }
+   ],
+   "vocab": [
+    {
+     "term": "Lard factor",
+     "def": "Words cut ÷ original words: how much of a sentence was filler."
+    },
+    {
+     "term": "Nominalization",
+     "def": "A verb disguised as a noun: “made a decision” for “decided.”"
+    }
+   ],
+   "due": [
+    {
+     "when": "Wed., Apr. 28",
+     "what": "Micro 9 in class (bring your revised paragraph)"
+    },
+    {
+     "when": "Sun., May 2",
+     "what": "Paper 4 Workshop draft (PDF) · Wk14 Discussion post"
+    }
+   ],
+   "lobby": [
+    "process",
+    "style",
+    "position"
+   ]
   },
   {
    "date": "2027-04-28",
    "week": 14,
    "paper": 4,
-   "draft": true,
-   "image": null
+   "kicker": "Write",
+   "title": "Cutting the Lard",
+   "image": {
+    "src": "img/owen-anthem-draft.jpg",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/%22Anthem_for_Doomed_Youth%22_by_Wilfred_Owen_%28English%29.jpg?width=1400",
+    "alt": "A handwritten draft of Wilfred Owen's poem “Anthem for Doomed Youth,” with words crossed out and rewritten.",
+    "credit": "Wilfred Owen, draft of “Anthem for Doomed Youth,” 1917. Public domain, via Wikimedia Commons.",
+    "contain": true
+   },
+   "quote": {
+    "text": "The difference between the almost right word and the right word is really a large matter—'tis the difference between the lightning-bug and the lightning.",
+    "by": "Mark Twain",
+    "source": "letter to George Bainton, 1888"
+   },
+   "raiser": "Read your revised paragraph aloud to a neighbor. Where do they stumble?",
+   "objectives": [
+    "Explain revision choices, including what you kept on purpose.",
+    "Draft the rest of Paper 4 with concise, active sentences."
+   ],
+   "slos": [
+    2,
+    3
+   ],
+   "program": [
+    {
+     "at": "6:00",
+     "kind": "raiser",
+     "title": "Curtain raiser",
+     "detail": "Read it aloud"
+    },
+    {
+     "at": "6:10",
+     "kind": "write",
+     "title": "Wk14 Micro Essay in Clarity",
+     "detail": "Paramedic before and after · 40 minutes"
+    },
+    {
+     "at": "6:55",
+     "kind": "break",
+     "title": "Intermission"
+    },
+    {
+     "at": "7:02",
+     "kind": "write",
+     "title": "Drafting time and conferences",
+     "detail": "Workshop draft due Sunday"
+    },
+    {
+     "at": "7:55",
+     "kind": "close",
+     "title": "Curtain call",
+     "detail": "PDF of your full draft by Sunday"
+    }
+   ],
+   "due": [
+    {
+     "when": "Sun., May 2",
+     "what": "Paper 4 Workshop draft (PDF from Clarity)"
+    }
+   ],
+   "lobby": [
+    "process",
+    "style",
+    "workshop"
+   ]
   },
   {
    "date": "2027-05-03",
    "week": 15,
    "paper": 4,
-   "draft": true,
-   "image": null
+   "kicker": "Workshop",
+   "title": "Last Workshop",
+   "image": {
+    "src": "img/chrysler-skyline.jpg",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/Chrysler_Building_Midtown_Manhattan_New_York_City_1932.jpg?width=1400",
+    "alt": "Panoramic 1932 view across Midtown Manhattan toward the Chrysler Building and the Queensboro Bridge.",
+    "credit": "Samuel H. Gottscho, <em>Chrysler Building, Midtown Manhattan</em>, 1932. Library of Congress. No known restrictions.",
+    "contain": false
+   },
+   "quote": {
+    "text": "Make it new.",
+    "by": "Ezra Pound",
+    "source": "title of his 1934 essay collection"
+   },
+   "raiser": "Copy your thesis exactly as it appears in your draft. Is it a position?",
+   "objectives": [
+    "Reverse-outline a position argument.",
+    "Give specific, reader-based feedback, including on fairness to the other side."
+   ],
+   "slos": [
+    3
+   ],
+   "program": [
+    {
+     "at": "6:00",
+     "kind": "raiser",
+     "title": "Curtain raiser",
+     "detail": "Is your thesis a position?"
+    },
+    {
+     "at": "6:08",
+     "kind": "talk",
+     "title": "Revision: higher-order concerns first",
+     "deck": "wk10-revision"
+    },
+    {
+     "at": "6:20",
+     "kind": "workshop",
+     "title": "Reverse-outline your draft",
+     "detail": "15 minutes"
+    },
+    {
+     "at": "6:37",
+     "kind": "workshop",
+     "title": "Peer review, draft one",
+     "detail": "Check the counterargument for straw men"
+    },
+    {
+     "at": "7:15",
+     "kind": "break",
+     "title": "Intermission"
+    },
+    {
+     "at": "7:22",
+     "kind": "workshop",
+     "title": "Peer review, draft two"
+    },
+    {
+     "at": "7:58",
+     "kind": "close",
+     "title": "Curtain call",
+     "detail": "Finish reviews by Tuesday"
+    }
+   ],
+   "due": [
+    {
+     "when": "Tue., May 4",
+     "what": "Both peer reviews · Wk14 Discussion replies"
+    },
+    {
+     "when": "Wed., May 12",
+     "what": "Paper 4 final draft and Process Memo"
+    }
+   ],
+   "lobby": [
+    "workshop",
+    "process",
+    "position"
+   ]
   },
   {
    "date": "2027-05-05",
    "week": 15,
    "paper": 4,
-   "draft": true,
-   "image": null
+   "kicker": "Last night of the season",
+   "title": "Curtain Call",
+   "image": {
+    "src": "img/chrysler-1932.jpg",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/Chrysler_Building_1932_%28cropped%29.jpg?width=1400",
+    "alt": "The Chrysler Building's terraced steel crown, ringed with triangular windows, rising over Manhattan in 1932.",
+    "credit": "Samuel H. Gottscho, <em>Chrysler Building</em>, 1932. Library of Congress. No known restrictions.",
+    "contain": false
+   },
+   "quote": {
+    "text": "I do not weep at the world—I am too busy sharpening my oyster knife.",
+    "by": "Zora Neale Hurston",
+    "source": "“How It Feels to Be Colored Me,” 1928"
+   },
+   "raiser": "Open your first micro essay from January. What would you change now?",
+   "objectives": [
+    "Revise for organization, evidence, and fairness to the other side.",
+    "Reflect on your growth as a reader and writer."
+   ],
+   "slos": [
+    2,
+    3
+   ],
+   "program": [
+    {
+     "at": "6:00",
+     "kind": "raiser",
+     "title": "Curtain raiser",
+     "detail": "January you, May you"
+    },
+    {
+     "at": "6:10",
+     "kind": "write",
+     "title": "Writing time and conferences"
+    },
+    {
+     "at": "7:10",
+     "kind": "break",
+     "title": "Intermission"
+    },
+    {
+     "at": "7:17",
+     "kind": "write",
+     "title": "Course surveys",
+     "detail": "The college's evaluation and mine · 15 minutes"
+    },
+    {
+     "at": "7:35",
+     "kind": "write",
+     "title": "Writing time and conferences"
+    },
+    {
+     "at": "7:58",
+     "kind": "close",
+     "title": "Curtain call",
+     "detail": "Paper 4 due Wednesday, May 12"
+    }
+   ],
+   "due": [
+    {
+     "when": "Sun., May 9",
+     "what": "Wk15 Discussion post: Four Papers Later"
+    },
+    {
+     "when": "Wed., May 12, 11:59 p.m.",
+     "what": "Paper 4 final draft (Clarity) and Process Memo"
+    }
+   ],
+   "lobby": [
+    "course",
+    "position",
+    "lit"
+   ]
   },
   {
    "date": "2027-05-10",
    "week": 16,
    "paper": 4,
    "draft": true,
-   "title": "Finals week: see the final exam schedule",
+   "title": "Finals week · Paper 4 due Wed., May 12 (meeting time: see the final exam schedule)",
    "image": null
   }
  ],
@@ -2802,6 +3582,123 @@ window.CCCC = {
    ],
    "title": "Notice → puzzle → claim",
    "body": "Find the detail that breaks the pattern. Ask why the work does that. Your answer is your claim.",
+   "image": null
+  },
+  {
+   "id": "bernays",
+   "type": "figure",
+   "tags": [
+    "fallacy",
+    "advertising",
+    "position"
+   ],
+   "title": "Edward Bernays",
+   "sub": "1891–1995 · Vienna; raised in New York",
+   "body": "Sigmund Freud's nephew and a founder of public relations. He worked on American propaganda in World War I, then sold products, politicians, and ideas for six decades.",
+   "image": null
+  },
+  {
+   "id": "lippmann",
+   "type": "figure",
+   "tags": [
+    "sources",
+    "position"
+   ],
+   "title": "Walter Lippmann",
+   "sub": "1889–1974 · New York",
+   "body": "Journalist and columnist. *Public Opinion* (1922) argued that we act on “pictures in our heads,” not on the world itself, a century before the newsfeed.",
+   "image": null
+  },
+  {
+   "id": "strunk",
+   "type": "figure",
+   "tags": [
+    "style",
+    "process"
+   ],
+   "image": {
+    "src": "img/hemingway-typewriter.jpg",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/Ernest_Hemingway_typewriter.jpg?width=1400",
+    "alt": "Ernest Hemingway's Underwood portable typewriter beside its leather case.",
+    "credit": "Ernest Hemingway's Underwood portable typewriter. Via Wikimedia Commons.",
+    "contain": false
+   },
+   "title": "William Strunk Jr.",
+   "sub": "1869–1946 · Cornell University",
+   "body": "His privately printed *Elements of Style* (1918) told students to “omit needless words.” His former student E. B. White revised it into a bestseller in 1959."
+  },
+  {
+   "id": "q-torches",
+   "type": "trivia",
+   "tags": [
+    "fallacy",
+    "advertising"
+   ],
+   "title": "In 1929, what did Bernays call the cigarettes he had young women smoke in New York's Easter Parade?",
+   "answer": "“Torches of freedom.” A tobacco company paid for the stunt; the slogan tied smoking to women's liberation, with no evidence attached.",
+   "image": null
+  },
+  {
+   "id": "t-fallacy",
+   "type": "term",
+   "tags": [
+    "fallacy",
+    "position"
+   ],
+   "title": "Logical fallacy",
+   "body": "A common error in reasoning. A fallacious argument can be psychologically compelling without being rationally compelling.",
+   "image": null
+  },
+  {
+   "id": "t-steelman",
+   "type": "term",
+   "tags": [
+    "position",
+    "workshop"
+   ],
+   "title": "Steel man",
+   "body": "The opposite of a straw man: the other side, stated so fairly that its own believers would say, “Yes, that's my view.”",
+   "image": null
+  },
+  {
+   "id": "t-tertiary",
+   "type": "term",
+   "tags": [
+    "sources"
+   ],
+   "title": "Tertiary source",
+   "body": "A summary of other people's research: encyclopedias, textbooks, Wikipedia. Great for leads; not evidence.",
+   "image": null
+  },
+  {
+   "id": "tip-craap",
+   "type": "tip",
+   "tags": [
+    "sources"
+   ],
+   "title": "Ask the CRAAP questions",
+   "body": "Currency, Relevance, Authority, Accuracy, Purpose. It doesn't matter which acronym you use; it matters that you ask.",
+   "image": null
+  },
+  {
+   "id": "tip-lard",
+   "type": "tip",
+   "tags": [
+    "style",
+    "process"
+   ],
+   "title": "Compute your lard factor",
+   "body": "Words cut ÷ original words. Untrained prose often runs a third or more. Ask: who's kicking whom?",
+   "image": null
+  },
+  {
+   "id": "tip-position",
+   "type": "tip",
+   "tags": [
+    "position"
+   ],
+   "title": "Could it end with “it depends”?",
+   "body": "Then it isn't a position yet. Take a side, qualify it honestly, and answer the strongest objection.",
    "image": null
   }
  ]
