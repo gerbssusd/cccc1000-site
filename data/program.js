@@ -1103,47 +1103,533 @@ window.CCCC = {
    "date": "2027-03-08",
    "week": 8,
    "paper": 3,
-   "draft": true,
-   "title": "Paper 3 begins",
-   "image": null
+   "kicker": "Read & discuss",
+   "title": "What Does It Do?",
+   "image": {
+    "src": "img/hurston-van-vechten.jpg",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Zora_Neale_Hurston_LCCN2004663047.jpg?width=1400",
+    "alt": "Portrait photograph of Zora Neale Hurston, smiling, in a patterned dress.",
+    "credit": "Carl Van Vechten, <em>Portrait of Zora Neale Hurston</em>, 1938. Library of Congress. Public domain.",
+    "contain": false
+   },
+   "quote": {
+    "text": "No, I do not weep at the world—I am too busy sharpening my oyster knife.",
+    "by": "Zora Neale Hurston",
+    "source": "“How It Feels to Be Colored Me,” 1928"
+   },
+   "raiser": "One detail from “Sweat” or “The Fly” that you can't stop thinking about. Write it down.",
+   "objectives": [
+    "Turn details in a story into an arguable claim about what it does.",
+    "Join a scholar's conversation: agree and extend, complicate, or disagree."
+   ],
+   "slos": [
+    1,
+    2
+   ],
+   "program": [
+    {
+     "at": "6:00",
+     "kind": "raiser",
+     "title": "Curtain raiser",
+     "detail": "The detail you can't stop thinking about"
+    },
+    {
+     "at": "6:10",
+     "kind": "discuss",
+     "title": "“Sweat” and “Demonizing the Devil”",
+     "detail": "Is the snake God's judgment, or Delia's?"
+    },
+    {
+     "at": "6:45",
+     "kind": "discuss",
+     "title": "“The Fly”",
+     "detail": "Why does the boss forget?"
+    },
+    {
+     "at": "7:08",
+     "kind": "break",
+     "title": "Intermission"
+    },
+    {
+     "at": "7:15",
+     "kind": "talk",
+     "title": "Writing an interpretive argument",
+     "deck": "wk08-interpretive"
+    },
+    {
+     "at": "7:45",
+     "kind": "workshop",
+     "title": "Notice → puzzle → claim",
+     "detail": "Read the *Metropolis* poster in pairs"
+    },
+    {
+     "at": "7:58",
+     "kind": "close",
+     "title": "Curtain call",
+     "detail": "Start looking for your Representative Graphic"
+    }
+   ],
+   "vocab": [
+    {
+     "term": "Interpretation",
+     "def": "An arguable claim about what a work does, built from details you can point to."
+    },
+    {
+     "term": "Postlapsarian",
+     "def": "After the Fall: set in a world that has lost its Eden."
+    }
+   ],
+   "due": [
+    {
+     "when": "Wed., Mar. 10",
+     "what": "Read the Wk08 Writing Text (Writing for Success 7.1–7.3)"
+    },
+    {
+     "when": "Sun., Mar. 14",
+     "what": "Wk08 Discussion post: Is Delia Innocent?"
+    }
+   ],
+   "lobby": [
+    "interpret",
+    "harlem",
+    "lit"
+   ]
   },
   {
    "date": "2027-03-10",
    "week": 8,
    "paper": 3,
-   "draft": true,
-   "image": null
+   "kicker": "Write",
+   "title": "Refining the Sentence",
+   "image": {
+    "src": "img/hemingway-typewriter.jpg",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/Ernest_Hemingway_typewriter.jpg?width=1400",
+    "alt": "Ernest Hemingway's Underwood portable typewriter beside its leather case.",
+    "credit": "Ernest Hemingway's Underwood portable typewriter. Via Wikimedia Commons.",
+    "contain": false
+   },
+   "quote": {
+    "text": "Omit needless words.",
+    "by": "William Strunk Jr.",
+    "source": "*The Elements of Style*, 1918"
+   },
+   "raiser": "Find the most boring sentence in your last micro essay. Copy it out.",
+   "objectives": [
+    "Vary sentence openings and combine choppy sentences.",
+    "Use coordination, subordination, and parallelism on purpose."
+   ],
+   "slos": [
+    2,
+    3
+   ],
+   "program": [
+    {
+     "at": "6:00",
+     "kind": "raiser",
+     "title": "Curtain raiser",
+     "detail": "Your most boring sentence"
+    },
+    {
+     "at": "6:08",
+     "kind": "talk",
+     "title": "Refining your writing",
+     "deck": "wk08-refining"
+    },
+    {
+     "at": "6:45",
+     "kind": "workshop",
+     "title": "Rebuild the paragraph",
+     "detail": "Make “Sweat” sound like a writer told it"
+    },
+    {
+     "at": "7:05",
+     "kind": "break",
+     "title": "Intermission"
+    },
+    {
+     "at": "7:12",
+     "kind": "write",
+     "title": "Wk08 Micro Essay in Clarity",
+     "detail": "One detail, read closely · mark [V] [S] [P] · 40 minutes"
+    },
+    {
+     "at": "7:55",
+     "kind": "close",
+     "title": "Curtain call",
+     "detail": "Quiz 3 on commas Monday"
+    }
+   ],
+   "vocab": [
+    {
+     "term": "Subordination",
+     "def": "Joining an idea of lesser weight to a main clause, so the main clause carries the point."
+    },
+    {
+     "term": "Parallelism",
+     "def": "Matching grammatical form for matching ideas: nouns with nouns, phrases with phrases."
+    }
+   ],
+   "due": [
+    {
+     "when": "Mon., Mar. 15",
+     "what": "Quiz 3 (commas) · read “Spotted Horses,” watch *Metropolis*, listen to the Hot Five"
+    },
+    {
+     "when": "Wed., Mar. 17, 6 p.m.",
+     "what": "Representative Graphic (image, citation, working claim)"
+    }
+   ],
+   "lobby": [
+    "interpret",
+    "process",
+    "lit"
+   ]
   },
   {
    "date": "2027-03-15",
    "week": 9,
    "paper": 3,
-   "draft": true,
-   "title": "Quiz 3: Commas",
-   "image": null
+   "kicker": "Quiz & discuss",
+   "title": "Head, Hands, and Heart",
+   "image": {
+    "src": "img/metropolis-set.jpg",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/Set_photograph_from_%E2%80%9CMetropolis%E2%80%9D_%281927%29.jpg?width=1400",
+    "alt": "Set photograph of the futuristic main street in Fritz Lang's Metropolis, lined with towers and elevated roadways.",
+    "credit": "Set photograph from <em>Metropolis</em>, UFA, 1927. Public domain, via Wikimedia Commons.",
+    "contain": false
+   },
+   "quote": {
+    "text": "The mediator between head and hands must be the heart!",
+    "by": "Fritz Lang and Thea von Harbou",
+    "source": "*Metropolis*, 1927 (intertitle)"
+   },
+   "raiser": "A story, a film, a record: which one would you rather write 1,500 words about?",
+   "objectives": [
+    "Interpret a detail in a film, a recording, or a story.",
+    "Identify active and passive voice, and choose between them on purpose."
+   ],
+   "slos": [
+    1,
+    3
+   ],
+   "program": [
+    {
+     "at": "6:00",
+     "kind": "quiz",
+     "title": "Style & Mechanics Quiz 3",
+     "detail": "Commas · on paper · 12 minutes"
+    },
+    {
+     "at": "6:15",
+     "kind": "discuss",
+     "title": "“Spotted Horses”",
+     "detail": "Who's the joke on?"
+    },
+    {
+     "at": "6:35",
+     "kind": "discuss",
+     "title": "*Metropolis* and the Hot Five",
+     "detail": "Machines, crowds, and the solo"
+    },
+    {
+     "at": "7:08",
+     "kind": "break",
+     "title": "Intermission"
+    },
+    {
+     "at": "7:15",
+     "kind": "talk",
+     "title": "Active and passive voice",
+     "deck": "wk09-voice"
+    },
+    {
+     "at": "7:58",
+     "kind": "close",
+     "title": "Curtain call",
+     "detail": "Representative Graphic due Wednesday at 6"
+    }
+   ],
+   "vocab": [
+    {
+     "term": "Passive voice",
+     "def": "A form of *be* plus a past participle; the subject receives the action, and the doer may vanish."
+    },
+    {
+     "term": "Scat",
+     "def": "Wordless syllables sung like an instrument's solo."
+    },
+    {
+     "term": "Intertitle",
+     "def": "Printed text between shots of a silent film."
+    }
+   ],
+   "due": [
+    {
+     "when": "Wed., Mar. 17, 6 p.m.",
+     "what": "Representative Graphic: upload image, citation, and working claim"
+    },
+    {
+     "when": "Sun., Mar. 21",
+     "what": "Paper 3 Workshop draft (PDF) · Wk09 Discussion post"
+    }
+   ],
+   "lobby": [
+    "film",
+    "jazz",
+    "interpret"
+   ]
   },
   {
    "date": "2027-03-17",
    "week": 9,
    "paper": 3,
-   "draft": true,
-   "image": null
+   "kicker": "Presentation night",
+   "title": "The Gallery Opens",
+   "image": {
+    "src": "img/chrysler-1932.jpg",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/Chrysler_Building_1932_%28cropped%29.jpg?width=1400",
+    "alt": "The Chrysler Building's terraced steel crown, ringed with triangular windows, rising over Manhattan in 1932.",
+    "credit": "Samuel H. Gottscho, <em>Chrysler Building</em>, 1932. Library of Congress. No known restrictions.",
+    "contain": false
+   },
+   "quote": {
+    "text": "On or about December 1910 human character changed.",
+    "by": "Virginia Woolf",
+    "source": "“Mr. Bennett and Mrs. Brown,” 1924"
+   },
+   "raiser": "Practice your 90 seconds with a neighbor: what is it, what makes it modernist, what does it do?",
+   "objectives": [
+    "Propose a Paper 3 topic with a working claim.",
+    "Write an introduction, a body paragraph, and a counterargument for your claim."
+   ],
+   "slos": [
+    1,
+    2,
+    3
+   ],
+   "program": [
+    {
+     "at": "6:00",
+     "kind": "raiser",
+     "title": "Curtain raiser",
+     "detail": "Rehearse with a neighbor"
+    },
+    {
+     "at": "6:08",
+     "kind": "discuss",
+     "title": "Representative Graphics, part one",
+     "detail": "60–90 seconds each"
+    },
+    {
+     "at": "6:35",
+     "kind": "break",
+     "title": "Intermission"
+    },
+    {
+     "at": "6:42",
+     "kind": "discuss",
+     "title": "Representative Graphics, part two",
+     "detail": "60–90 seconds each"
+    },
+    {
+     "at": "7:12",
+     "kind": "write",
+     "title": "Wk09 Micro Essay in Clarity",
+     "detail": "Testing your Paper 3 claim · 40 minutes"
+    },
+    {
+     "at": "7:55",
+     "kind": "close",
+     "title": "Curtain call",
+     "detail": "Workshop draft due Sunday"
+    }
+   ],
+   "vocab": [
+    {
+     "term": "Working claim",
+     "def": "Your current best answer to “what does this work do?” Expect to revise it."
+    }
+   ],
+   "due": [
+    {
+     "when": "Sun., Mar. 21",
+     "what": "Paper 3 Workshop draft (PDF from Clarity)"
+    },
+    {
+     "when": "Mon., Mar. 22",
+     "what": "Read the Wk10 Writing Text: Revising"
+    }
+   ],
+   "lobby": [
+    "interpret",
+    "art",
+    "architecture"
+   ]
   },
   {
    "date": "2027-03-22",
    "week": 10,
    "paper": 3,
-   "draft": true,
-   "title": "Paper 3 workshop",
-   "image": null
+   "kicker": "Workshop",
+   "title": "Seeing Again",
+   "image": {
+    "src": "img/owen-anthem-draft.jpg",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/%22Anthem_for_Doomed_Youth%22_by_Wilfred_Owen_%28English%29.jpg?width=1400",
+    "alt": "A handwritten draft of Wilfred Owen's poem “Anthem for Doomed Youth,” with words crossed out and rewritten.",
+    "credit": "Wilfred Owen, draft of “Anthem for Doomed Youth,” 1917. Public domain, via Wikimedia Commons.",
+    "contain": true
+   },
+   "quote": {
+    "text": "The difference between the almost right word and the right word is really a large matter—'tis the difference between the lightning-bug and the lightning.",
+    "by": "Mark Twain",
+    "source": "letter to George Bainton, 1888"
+   },
+   "raiser": "Copy your thesis exactly as it appears in your draft. Is it the thesis you meant?",
+   "objectives": [
+    "Reverse-outline a draft and revise its organization.",
+    "Give specific, reader-based feedback on a classmate's interpretation."
+   ],
+   "slos": [
+    3
+   ],
+   "program": [
+    {
+     "at": "6:00",
+     "kind": "raiser",
+     "title": "Curtain raiser",
+     "detail": "Your thesis, word for word"
+    },
+    {
+     "at": "6:08",
+     "kind": "talk",
+     "title": "Revision: higher-order concerns first",
+     "deck": "wk10-revision"
+    },
+    {
+     "at": "6:30",
+     "kind": "workshop",
+     "title": "Reverse-outline your draft",
+     "detail": "15 minutes"
+    },
+    {
+     "at": "6:47",
+     "kind": "workshop",
+     "title": "Peer review, draft one"
+    },
+    {
+     "at": "7:20",
+     "kind": "break",
+     "title": "Intermission"
+    },
+    {
+     "at": "7:27",
+     "kind": "workshop",
+     "title": "Peer review, draft two"
+    },
+    {
+     "at": "7:58",
+     "kind": "close",
+     "title": "Curtain call",
+     "detail": "Finish reviews by Tuesday"
+    }
+   ],
+   "vocab": [
+    {
+     "term": "Higher-order concerns",
+     "def": "Purpose, thesis, organization, development, sources, audience. Fix these first."
+    },
+    {
+     "term": "Reverse outline",
+     "def": "An outline of the draft you actually wrote, paragraph by paragraph."
+    }
+   ],
+   "due": [
+    {
+     "when": "Tue., Mar. 23",
+     "what": "Both peer reviews · Wk09 Discussion replies"
+    },
+    {
+     "when": "Wed., Mar. 24",
+     "what": "Paper 3 final draft and Process Memo (with AI disclosure)"
+    }
+   ],
+   "lobby": [
+    "process",
+    "workshop",
+    "interpret"
+   ]
   },
   {
    "date": "2027-03-24",
    "week": 10,
    "paper": 3,
-   "draft": true,
-   "title": "Paper 3 due",
-   "image": null
+   "kicker": "Paper night",
+   "title": "Paper 3 Comes Due",
+   "image": {
+    "src": "img/metropolis-poster.jpg",
+    "remote": "https://en.wikipedia.org/wiki/Special:FilePath/Metropolis_%28German_three-sheet_poster%29.jpg?width=1400",
+    "alt": "Art deco film poster: a metallic robot woman's face before a towering city of skyscrapers, with the title Metropolis.",
+    "credit": "Heinz Schulz-Neudamm, poster for <em>Metropolis</em>, 1927. Public domain in the US, via Wikipedia.",
+    "contain": true
+   },
+   "quote": {
+    "text": "Use no superfluous word, no adjective which does not reveal something.",
+    "by": "Ezra Pound",
+    "source": "“A Few Don'ts by an Imagiste,” 1913"
+   },
+   "raiser": "Read one body paragraph. Find the interpretation sentence. Is it there?",
+   "objectives": [
+    "Revise for interpretation over summary.",
+    "Disclose and reflect on any AI use in your process."
+   ],
+   "slos": [
+    2,
+    3
+   ],
+   "program": [
+    {
+     "at": "6:00",
+     "kind": "raiser",
+     "title": "Curtain raiser",
+     "detail": "Find the interpretation sentence"
+    },
+    {
+     "at": "6:10",
+     "kind": "write",
+     "title": "Writing time and conferences"
+    },
+    {
+     "at": "7:18",
+     "kind": "break",
+     "title": "Intermission"
+    },
+    {
+     "at": "7:25",
+     "kind": "write",
+     "title": "Writing time and conferences"
+    },
+    {
+     "at": "7:55",
+     "kind": "close",
+     "title": "Curtain call",
+     "detail": "Submit in Clarity · memo · then rest: spring recess"
+    }
+   ],
+   "due": [
+    {
+     "when": "Tonight, 11:59 p.m.",
+     "what": "Paper 3 final draft (Clarity) and Process Memo"
+    },
+    {
+     "when": "Thu., Mar. 25",
+     "what": "Wk10 Discussion post (replies by Sun., Mar. 28)"
+    }
+   ],
+   "lobby": [
+    "interpret",
+    "film",
+    "jazz"
+   ]
   },
   {
    "date": "2027-04-05",
@@ -2201,6 +2687,121 @@ window.CCCC = {
    ],
    "title": "Six lanes into modernism",
    "body": "Literature · art · architecture · jazz · film · advertising. Choose one and follow it through every paper.",
+   "image": null
+  },
+  {
+   "id": "mansfield",
+   "type": "figure",
+   "tags": [
+    "lit",
+    "war",
+    "interpret"
+   ],
+   "image": {
+    "src": "img/mansfield-1917.jpg",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/Mansfield_1917.jpg?width=1400",
+    "alt": "Katherine Mansfield seated in a deck chair on a garden lawn, wearing a cape, a large open book on her lap; her name is handwritten below the photograph.",
+    "credit": "<em>Katherine Mansfield</em>, c. 1916–17. Public domain, via Wikimedia Commons.",
+    "contain": false
+   },
+   "title": "Katherine Mansfield",
+   "sub": "1888–1923 · Wellington, New Zealand",
+   "body": "Master of the modern short story. She lost her brother in the war in 1915; “The Fly” (1922) returns to that grief without ever naming it."
+  },
+  {
+   "id": "hot-five",
+   "type": "work",
+   "tags": [
+    "jazz",
+    "interpret"
+   ],
+   "image": {
+    "src": "img/hot-five-ad-1928.jpg",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/Hotter_Than_That_Okeh_ad_Louis_Armstrong_Hot_Five_1928.jpg?width=1400",
+    "alt": "A 1928 OKeh Records ad: a woman in a spotted costume dances above stylized flames over the line “Hoof your stuff to a Blues heat… blazed by Louis Armstrong and His Hot Five,” listing “Hotter Than That” and “Savoy Blues.”",
+    "credit": "OKeh Records advertisement for Louis Armstrong and His Hot Five, 1928. “Race Records” was the industry’s label for records marketed to Black listeners. Public domain, via Wikimedia Commons.",
+    "contain": false
+   },
+   "title": "Louis Armstrong and His Hot Five",
+   "sub": "OKeh Records · Chicago · 1925–1928",
+   "body": "A studio band that never toured: Armstrong, Kid Ory, Johnny Dodds, Lil Hardin Armstrong, and Johnny St. Cyr. Its 1926 records entered the public domain on 1 January 2027."
+  },
+  {
+   "id": "fire-1926",
+   "type": "work",
+   "tags": [
+    "harlem",
+    "lit",
+    "interpret"
+   ],
+   "title": "*Fire!!*",
+   "sub": "One issue · November 1926",
+   "body": "Wallace Thurman, Zora Neale Hurston, Langston Hughes, Aaron Douglas, and other young artists founded it to publish what older Black magazines wouldn't. It lasted one issue. “Sweat” was in it.",
+   "image": null
+  },
+  {
+   "id": "t-interpret",
+   "type": "term",
+   "tags": [
+    "interpret",
+    "course"
+   ],
+   "title": "Interpretation",
+   "body": "An arguable claim about what a work does, built from details you can point to. If no one could disagree, it isn't an interpretation yet.",
+   "image": null
+  },
+  {
+   "id": "t-passive",
+   "type": "term",
+   "tags": [
+    "style",
+    "interpret"
+   ],
+   "title": "Passive voice",
+   "body": "A form of *be* plus a past participle: “was recorded,” “is driven.” The subject receives the action, and the doer can disappear.",
+   "image": null
+  },
+  {
+   "id": "q-scat",
+   "type": "trivia",
+   "tags": [
+    "jazz",
+    "interpret"
+   ],
+   "title": "Which 1926 Hot Five record made “scat” singing famous?",
+   "answer": "“Heebie Jeebies.” Legend says Armstrong dropped his lyric sheet and improvised; he told the story many ways.",
+   "image": null
+  },
+  {
+   "id": "q-buenos",
+   "type": "trivia",
+   "tags": [
+    "film",
+    "interpret"
+   ],
+   "title": "In 2008, where was a nearly complete print of *Metropolis*, missing for 80 years, rediscovered?",
+   "answer": "In Buenos Aires, at the Museo del Cine. The restored film premiered in 2010.",
+   "image": null
+  },
+  {
+   "id": "tip-reverse",
+   "type": "tip",
+   "tags": [
+    "process",
+    "workshop"
+   ],
+   "title": "Outline it backward",
+   "body": "Copy your thesis word for word. Then list each paragraph's main idea and how it supports the thesis. The gaps jump out.",
+   "image": null
+  },
+  {
+   "id": "tip-notice",
+   "type": "tip",
+   "tags": [
+    "interpret"
+   ],
+   "title": "Notice → puzzle → claim",
+   "body": "Find the detail that breaks the pattern. Ask why the work does that. Your answer is your claim.",
    "image": null
   }
  ]
